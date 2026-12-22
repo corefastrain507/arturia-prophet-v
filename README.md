@@ -62,3 +62,4 @@ Set the Mixer balance to roughly seventy percent Prophet-5 and thirty percent VS
 Arturia and Prophet V are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Arturia. Product behaviour and available features may differ between versions.
 
 <!-- m:235f9633be -->
+
